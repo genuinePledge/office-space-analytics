@@ -1,0 +1,21 @@
+{
+  "name": "office-space-analytics-backend",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "ts-node --project tsconfig.json --esm src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.1.0",
+    "fastify": "^5.6.2"
+  },
+  "devDependencies": {
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.1",
+    "typescript": "~5.9.3"
+  }
+}
